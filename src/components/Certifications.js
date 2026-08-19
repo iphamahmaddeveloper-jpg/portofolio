@@ -194,7 +194,7 @@ function CertCard({ cert, color }) {
         <h4 className="mt-2 text-lg font-black leading-tight tracking-tight">{cert.title}</h4>
         <p className="mt-2 text-sm leading-relaxed text-white/50">{cert.desc}</p>
         <a
-          href="#"
+          href="button"
           className={`mt-4 inline-flex rounded-full border px-4 py-2 text-xs font-black transition hover:opacity-80 ${c.badge}`}
         >
           View Credential →
